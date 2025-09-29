@@ -1,6 +1,6 @@
 # Personal-Read-Me
 
-# 👾 TheForbiddenOneCC
+# 👾 TheForbiddenOne
 
 **Learner. Coder. Always exploring.**
 
